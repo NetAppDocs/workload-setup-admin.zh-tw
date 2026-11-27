@@ -2,16 +2,62 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, enhancements, fixes' 
-summary: 了解 Workload Factory 管理功能的最新動態，例如雲端供應商認證、Codebox 增強功能等等。 
+summary: 查看 NetApp Workload Factory 管理的新功能和增強功能，包括雲端供應商憑證和 Codebox 更新。 
 ---
-= NetApp Workload Factory 管理功能的新增功能
+= NetApp Workload Factory 管理的新功能
 :allow-uri-read: 
 :icons: font
 :imagesdir: ./media/
 
 
 [role="lead"]
-了解 Workload Factory 管理功能的最新動態，例如雲端供應商認證、Codebox 增強功能等等。
+了解 NetApp Workload Factory 中新增和增強的管理功能，例如雲端供應商憑證和 Codebox，以便在設定和管理 Workload Factory 時充分利用新功能。
+
+
+
+[[26-november-2026]]
+== 2026 年 11 月 26 日
+
+
+
+[[edit-a-custom-dashboard-title-and-description]]
+=== 編輯自訂儀表板標題和執行摘要
+
+您可以從儀表板目錄或儀表板檢視編輯自訂儀表板的標題和執行摘要，以確保其資訊在儀表板變更時保持準確。這兩個欄位均為必填項，並且兩個儀表板可以擁有相同的標題。
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/manage-custom-dashboards.html["了解如何管理自訂儀表板"]
+
+
+
+[[associate-multiple-fsx-for-ontap-file-systems-with-a-link]]
+=== 將多個 FSx for ONTAP 檔案系統與連結建立關聯
+
+現在，您可以在一個工作流程中將多個 FSx for ONTAP 檔案系統與新的或現有的連結建立關聯，而無需為每個檔案系統重複關聯。您可以透過為每個檔案系統輸入 ONTAP 憑證，或將相同的憑證套用至多個檔案系統來驗證連結。
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["了解如何將連結與 FSx for ONTAP 檔案系統關聯"]
+
+
+
+[[26-november-2026]]
+== 2026 年 11 月 26 日
+
+
+
+[[edit-a-custom-dashboard-title-and-description]]
+=== 編輯自訂儀表板標題和執行摘要
+
+您可以從儀表板目錄或儀表板檢視編輯自訂儀表板的標題和執行摘要，以確保其資訊在儀表板變更時保持準確。這兩個欄位均為必填項，並且兩個儀表板可以擁有相同的標題。
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/manage-custom-dashboards.html["了解如何管理自訂儀表板"]
+
+
+
+[[associate-multiple-fsx-for-ontap-file-systems-with-a-link]]
+=== 將多個 FSx for ONTAP 檔案系統與連結建立關聯
+
+現在，您可以在一個工作流程中將多個 FSx for ONTAP 檔案系統與新的或現有的連結建立關聯，而無需為每個檔案系統重複關聯。您可以透過為每個檔案系統輸入 ONTAP 憑證，或將相同的憑證套用至多個檔案系統來驗證連結。
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["了解如何將連結與 FSx for ONTAP 檔案系統關聯"]
 
 
 

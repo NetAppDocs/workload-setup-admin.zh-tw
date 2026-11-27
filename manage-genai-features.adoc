@@ -21,7 +21,7 @@ summary: 在 Workload Factory 中控制對基於 Bedrock 的 AI 功能的存取�
 [[about-ai-features]]
 == 關於 AI 功能
 
-Workload Factory 包含多個 AI 驅動的功能，可增強您的體驗，例如 Ask Me、AI 代理程式、自訂儀表板、Rule 建構者，以及 EMS、資料庫日誌和延遲分析器。
+Workload Factory 包含多項 AI 驅動的功能，可增強您的體驗，例如 Ask Me、AI 代理程式、自訂儀表板、自訂規則，以及針對 EMS、資料庫日誌和延遲的分析器。
 
 身為 Workload Factory 系統管理員，您可以在 AI 設定頁面上控制這些功能如何使用 AI。
 
@@ -44,7 +44,7 @@ NetApp 代管的 Bedrock （建議）:: 使用 NetApp 代管的 AWS Bedrock 服�
 客戶代管的 Bedrock:: 使用您自己的 AWS Bedrock 組態。
 +
 --
-* 為獲得最佳效果，NetApp 建議將 Anthropic Claude Sonnet 4.5 或 4.6 與您的 Amazon Bedrock 組態一起使用
+* 為獲得最佳效果，NetApp 建議將最新的 Anthropic Claude Sonnet 模型與您的 Amazon Bedrock 組態搭配使用
 
 
 --
